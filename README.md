@@ -1,4 +1,6 @@
-# Lyrebird iOS 6 for iPad
+# Mynah iOS 6 for iPad
+
+Called Lyrebird until version 1.2.
 
 A Navidrome client for iPads still running iOS 6, built as a stereo turntable: albums pressed onto records, a tonearm you scrub with, an amber LCD that wakes with the track. Downloads file into the stock Music app.
 
@@ -7,7 +9,7 @@ my Cydia repo, not from here — there is no source in this repo.
 
 ## Installing
 
-Add `http://repo.theadipost.com` as a source in Cydia and install **Lyrebird iOS 6 for iPad**
+Add `http://repo.theadipost.com` as a source in Cydia and install **Mynah iOS 6 for iPad**
 from there.
 
 ## Reporting a bug
